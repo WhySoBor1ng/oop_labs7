@@ -1,0 +1,5 @@
+.vscode
+.clang-format
+build
+cmake-build-debug
+.idea
